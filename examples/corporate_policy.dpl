@@ -1,0 +1,37 @@
+# Corporate Information Security & Data Handling Policy modelled in DPL.
+# Demonstrates DPL for structured governance and compliance policies beyond software licences.
+
+policy "Achilles Data Handling & Acceptable Use Policy" {
+    version 2.1
+    author "Achilles Security & Governance Team"
+    effective "2026-01-15"
+    jurisdiction "Global Operations"
+    summary "Establishes mandatory controls for accessing, storing, and protecting internal and customer data across all teams."
+
+    permit {
+        remote_access "Permitted over company VPN with hardware-backed MFA."
+        approved_devices
+    }
+
+    require {
+        encryption_at_rest
+        access_control
+        audit_logging
+        incident_reporting "All suspected security incidents must be reported within 24 hours."
+    }
+
+    forbid {
+        unauthorized_sharing
+        data_resale
+        unmanaged_devices
+    }
+
+    section "Applicability" {
+        "This policy applies to all full-time employees, contractors, and automated services handling production or confidential records."
+    }
+
+    section "Enforcement & Review" {
+        "Policy compliance is reviewed quarterly through automated configuration audits and annual security training."
+        "Exceptions require written sign-off from the Chief Information Security Officer and expire after 90 days."
+    }
+}

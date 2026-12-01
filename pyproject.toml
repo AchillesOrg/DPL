@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpl"
+version = "0.1.0"
+description = "DPL (Daniel Publishing Language): a zero-dependency declarative DSL for publishing structured legal, licence, and policy documents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+dpl = "dpl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dpl*"]

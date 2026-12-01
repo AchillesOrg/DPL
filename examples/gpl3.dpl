@@ -1,0 +1,38 @@
+// GNU General Public License v3.0 modelled in DPL for comparison and analysis.
+
+license "GNU General Public License" {
+    version 3.0
+    author "Free Software Foundation"
+    effective "2007-06-29"
+    jurisdiction "International"
+    spdx "GPL-3.0-only"
+    summary "A strong copyleft license requiring complete source disclosure and preservation of the same license for derivative works."
+
+    permit {
+        use
+        modify
+        distribute
+        commercial_use
+        private_use
+        patent_grant
+    }
+
+    require {
+        attribution
+        source_disclosure
+        same_license
+        state_changes
+        include_copyright
+        include_license
+    }
+
+    forbid {
+        proprietary_derivatives
+        liability
+        warranty
+    }
+
+    clause "Copyleft Condition" {
+        "Conveying modified source versions or object code requires licensing the entire work as a whole under GPL-3.0 to anyone who comes into possession of a copy."
+    }
+}

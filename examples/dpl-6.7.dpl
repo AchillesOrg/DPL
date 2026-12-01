@@ -1,0 +1,42 @@
+# The Daniel Public License v6.7 — written in the Daniel Publishing Language (DPL).
+# The first DPL document written in DPL itself.
+
+license "Daniel Public License" {
+    version 6.7
+    author "Achilles"
+    effective "2026-12-01"
+    jurisdiction "International"
+    spdx "DPL-6.7"
+    summary "A reciprocal open-source licence that guarantees free use, modification, and redistribution while preventing proprietary lock-in."
+
+    permit {
+        use
+        modify
+        distribute
+        commercial_use
+        private_use
+    }
+
+    require {
+        attribution
+        source_disclosure
+        same_license
+        include_copyright
+    }
+
+    forbid {
+        proprietary_derivatives
+        trademark_use
+        liability
+        warranty
+    }
+
+    clause "Scope and Reciprocity" {
+        "This license applies to any software, documentation, or creative work explicitly distributed under the Daniel Public License v6.7."
+        "Any derivative work distributed to third parties must be made available with complete corresponding source code under these same terms."
+    }
+
+    clause "Disclaimer of Warranty" {
+        "The covered work is provided on an 'AS IS' basis, without warranties or conditions of any kind, either express or implied."
+    }
+}

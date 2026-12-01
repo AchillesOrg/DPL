@@ -1,0 +1,34 @@
+# MIT License modelled in DPL.
+
+license "MIT License" {
+    version 1.0
+    author "Massachusetts Institute of Technology"
+    jurisdiction "International"
+    spdx "MIT"
+    summary "A short, permissive software license allowing reuse within both open-source and proprietary software provided the copyright and license notice are preserved."
+
+    permit {
+        use
+        modify
+        distribute
+        commercial_use
+        private_use
+        sublicense
+        proprietary_derivatives
+    }
+
+    require {
+        attribution
+        include_copyright
+        include_license
+    }
+
+    forbid {
+        liability
+        warranty
+    }
+
+    clause "Permission Notice" {
+        "The copyright notice and permission notice shall be included in all copies or substantial portions of the Software."
+    }
+}
