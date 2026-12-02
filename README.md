@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="DPL logo" width="72" height="72" />
+
 # DPL — Daniel Publishing Language
 
 **DPL** (`dpl`) is a zero-dependency Python declarative DSL for authoring and publishing structured legal, licence, and policy documents (`.dpl`).
