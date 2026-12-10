@@ -57,7 +57,7 @@ Top-level blocks support `license`, `policy`, and `document`, optional metadata 
 ## Quick Install
 
 ```sh
-curl -fsSL https://hub.mandrusia.tech/AchillesOrg/DPL/raw/main/install.sh | sh
+curl -fsSL https://hub.mandrusia.com/AchillesOrg/DPL/raw/main/install.sh | sh
 ```
 
 ## Installation
